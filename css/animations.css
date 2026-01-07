@@ -1,0 +1,202 @@
+/* Project Animations */
+
+/* Fade in animation for page load */
+@keyframes fadeIn {
+   from { opacity: 0; transform: translateY(20px); }
+   to { opacity: 1; transform: translateY(0); }
+}
+
+/* Slide in from left */
+@keyframes slideInLeft {
+   from { opacity: 0; transform: translateX(-50px); }
+   to { opacity: 1; transform: translateX(0); }
+}
+
+/* Bounce animation */
+@keyframes bounce {
+   0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+   40% { transform: translateY(-10px); }
+   60% { transform: translateY(-5px); }
+}
+
+/* Pulse animation */
+@keyframes pulse {
+   0% { transform: scale(1); }
+   50% { transform: scale(1.05); }
+   100% { transform: scale(1); }
+}
+
+/* Loading spinner */
+@keyframes spin {
+   0% { transform: rotate(0deg); }
+   100% { transform: rotate(360deg); }
+}
+
+/* Page animations */
+body {
+   animation: fadeIn 0.6s ease-in-out;
+}
+
+.title {
+   animation: slideInLeft 0.8s ease-out;
+}
+
+/* Box hover animations */
+.box-container .box {
+   transition: all 0.3s ease;
+   animation: fadeIn 0.5s ease-in-out;
+}
+
+.box-container .box:hover {
+   transform: translateY(-5px);
+   box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* Button animations */
+.btn, .option-btn, .delete-btn {
+   transition: all 0.3s ease;
+   position: relative;
+   overflow: hidden;
+}
+
+.btn:hover, .option-btn:hover {
+   transform: translateY(-2px);
+   box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.delete-btn:hover {
+   transform: scale(1.05);
+   animation: pulse 0.6s infinite;
+}
+
+/* Form input animations */
+.box input, .box select, .box textarea {
+   transition: all 0.3s ease;
+}
+
+.box input:focus, .box select:focus, .box textarea:focus {
+   transform: scale(1.02);
+   box-shadow: 0 0 10px rgba(52, 152, 219, 0.3);
+}
+
+/* Image hover effects */
+.box-container .box img {
+   transition: all 0.3s ease;
+}
+
+.box-container .box:hover img {
+   transform: scale(1.1);
+}
+
+/* Price tag animation - subtle */
+.price {
+   transition: all 0.2s ease;
+}
+
+.price:hover {
+   transform: scale(1.03);
+}
+
+/* Navigation hover effects */
+.header .navbar a {
+   transition: all 0.3s ease;
+   position: relative;
+}
+
+.header .navbar a::after {
+   content: '';
+   position: absolute;
+   width: 0;
+   height: 2px;
+   bottom: -5px;
+   left: 50%;
+   background-color: var(--orange);
+   transition: all 0.3s ease;
+}
+
+.header .navbar a:hover::after {
+   width: 100%;
+   left: 0;
+}
+
+/* Loading animation for forms */
+.loading {
+   display: inline-block;
+   width: 20px;
+   height: 20px;
+   border: 3px solid #f3f3f3;
+   border-top: 3px solid var(--orange);
+   border-radius: 50%;
+   animation: spin 1s linear infinite;
+}
+
+/* Message animations */
+.message {
+   animation: slideInLeft 0.5s ease-out;
+}
+
+/* Cart/Wishlist icon bounce */
+.header .icons a {
+   transition: all 0.3s ease;
+}
+
+.header .icons a:hover {
+   animation: bounce 0.6s;
+}
+
+/* Product grid stagger animation */
+.box-container .box:nth-child(1) { animation-delay: 0.1s; }
+.box-container .box:nth-child(2) { animation-delay: 0.2s; }
+.box-container .box:nth-child(3) { animation-delay: 0.3s; }
+.box-container .box:nth-child(4) { animation-delay: 0.4s; }
+.box-container .box:nth-child(5) { animation-delay: 0.5s; }
+.box-container .box:nth-child(6) { animation-delay: 0.6s; }
+.box-container .box:nth-child(7) { animation-delay: 0.7s; }
+.box-container .box:nth-child(8) { animation-delay: 0.8s; }
+
+/* Smooth scrolling */
+html {
+   scroll-behavior: smooth;
+}
+
+/* Category count animation */
+.product-count {
+   transition: all 0.3s ease;
+}
+
+.box:hover .product-count {
+   color: var(--orange);
+   transform: scale(1.1);
+}
+
+/* Payment button special effects */
+.esewa-btn, .khalti-btn, .creditcard-btn {
+   transition: all 0.3s ease;
+   position: relative;
+}
+
+.esewa-btn:hover, .khalti-btn:hover, .creditcard-btn:hover {
+   transform: translateY(-3px);
+   box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+/* Dashboard stats animation */
+.dashboard .box h3 {
+   transition: all 0.3s ease;
+}
+
+.dashboard .box:hover h3 {
+   color: var(--orange);
+   transform: scale(1.1);
+}
+
+/* Mobile responsive animations */
+@media (max-width: 768px) {
+   .box-container .box:hover {
+      transform: translateY(-3px);
+   }
+   
+   .btn:hover, .option-btn:hover {
+      transform: translateY(-1px);
+   }
+}

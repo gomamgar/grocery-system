@@ -1,0 +1,132 @@
+/* Deals Page Styles */
+
+.deals-hero {
+   background: linear-gradient(135deg, #ff6b35, var(--orange));
+   color: var(--white);
+   text-align: center;
+   padding: 4rem 2rem;
+   margin-bottom: 3rem;
+}
+
+.deals-hero h1 {
+   font-size: 3.5rem;
+   margin-bottom: 1rem;
+}
+
+.offer-card {
+   background: var(--white);
+   border-radius: 1rem;
+   overflow: hidden;
+   box-shadow: var(--box-shadow);
+   transition: transform 0.3s ease;
+   position: relative;
+}
+
+.offer-card:hover {
+   transform: translateY(-5px);
+}
+
+.offer-badge {
+   position: absolute;
+   top: 1rem;
+   left: 1rem;
+   background: var(--red);
+   color: var(--white);
+   padding: 0.5rem 1rem;
+   border-radius: 2rem;
+   font-weight: bold;
+   z-index: 2;
+}
+
+.flash-deals {
+   background: var(--light-bg);
+   display: grid;
+   gap:1.5rem;
+   justify-content: center;
+   align-items: flex-start;
+}
+
+.flash-deals .products .box-container,
+.deals-grid {
+   display: grid;
+   grid-template-columns: repeat(4, 1fr);
+   gap: 2rem;
+   justify-content: center;
+   max-width: 120rem;
+   margin: 0 auto;
+}
+
+.countdown {
+   display: flex;
+   justify-content: center;
+   gap: 2rem;
+   margin: 2rem 0;
+}
+
+.countdown-item {
+   text-align: center;
+   background: var(--white);
+   padding: 1rem;
+   border-radius: 0.5rem;
+   min-width: 8rem;
+}
+
+.countdown-number {
+   font-size: 2.5rem;
+   font-weight: bold;
+   color: var(--orange);
+}
+
+.bulk-offers {
+   display: grid;
+   grid-template-columns: repeat(auto-fit, minmax(30rem, 1fr));
+   gap: 2rem;
+   margin: 3rem 0;
+   padding-left: 23rem;
+   
+}
+
+.bulk-card {
+   background: linear-gradient(45deg, var(--green), #2ed573);
+   color: var(--white);
+   padding: 2rem;
+   border-radius: 1rem;
+   text-align: center;
+   justify-content: center;
+
+}
+
+.bulk-card.orange {
+   background: linear-gradient(45deg, var(--orange), #ff6b35);
+}
+
+.bulk-card.red {
+   background: linear-gradient(45deg, var(--red), #ff4757);
+}
+
+.bulk-card i {
+   font-size: 3rem;
+   margin-bottom: 1rem;
+}
+
+.bulk-card .btn {
+   background: var(--white);
+   color: var(--green);
+}
+
+.bulk-card.orange .btn {
+   color: var(--orange);
+}
+
+.bulk-card.red .btn {
+   color: var(--red);
+}
+
+.deals-products {
+   padding-top: 2rem;
+}
+
+.original-price {
+   text-decoration: line-through;
+   color: var(--light-color);
+}

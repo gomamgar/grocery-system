@@ -1,0 +1,234 @@
+/* MeroKirana Modern Styles */
+
+/* Hero Section */
+.hero-buttons {
+   display: flex;
+   gap: 1.5rem;
+   margin-top: 2rem;
+}
+
+.btn-outline {
+   display: inline-block;
+   padding: 1.2rem 3rem;
+   font-size: 1.8rem;
+   color: var(--orange);
+   border: 2px solid var(--orange);
+   background: transparent;
+   border-radius: .5rem;
+   text-decoration: none;
+   transition: all 0.3s ease;
+}
+
+.btn-outline:hover {
+   background: var(--orange);
+   color: var(--white);
+}
+
+/* Category Cards */
+.category-card {
+   transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.category-card:hover {
+   transform: translateY(-5px);
+   box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.category-icon {
+   font-size: 4rem;
+   color: var(--orange);
+   margin-bottom: 1.5rem;
+}
+
+.category-icon i {
+   font-size: 4rem;
+}
+
+/* Features Section */
+.features {
+   padding: 5rem 2rem;
+   background: var(--light-bg);
+}
+
+.features .box-container {
+   display: grid;
+   grid-template-columns: repeat(auto-fit, minmax(25rem, 1fr));
+   gap: 2rem;
+   max-width: 120rem;
+   margin: 0 auto;
+}
+
+.features .box {
+   text-align: center;
+   padding: 3rem 2rem;
+   background: var(--white);
+   border-radius: 1rem;
+   box-shadow: var(--box-shadow);
+   transition: transform 0.3s ease;
+}
+
+.features .box:hover {
+   transform: translateY(-5px);
+}
+
+.features .box i {
+   font-size: 4rem;
+   color: var(--orange);
+   margin-bottom: 1.5rem;
+}
+
+.features .box h3 {
+   font-size: 2rem;
+   color: var(--black);
+   margin-bottom: 1rem;
+}
+
+.features .box p {
+   font-size: 1.4rem;
+   color: var(--light-color);
+   line-height: 1.8;
+}
+
+/* Quick Actions */
+.quick-actions {
+   position: fixed;
+   bottom: 2rem;
+   right: 2rem;
+   z-index: 1000;
+}
+
+.quick-actions .action-btn {
+   display: block;
+   width: 6rem;
+   height: 6rem;
+   background: var(--orange);
+   color: var(--white);
+   border-radius: 50%;
+   text-align: center;
+   line-height: 6rem;
+   font-size: 2rem;
+   margin-bottom: 1rem;
+   box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+   transition: all 0.3s ease; 
+}
+
+.quick-actions .action-btn:hover {
+   transform: scale(1.1);
+   background: var(--black);
+}
+
+/* Product Grid Enhancements */
+.products .box-container .box {
+   transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.products .box-container .box:hover {
+   transform: translateY(-5px);
+   box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+}
+
+/* Search Enhancement */
+.search-form {
+   background: linear-gradient(135deg, var(--orange), #ff6b35);
+   padding: 3rem 2rem;
+   margin-bottom: 3rem;
+}
+
+.search-form form {
+   max-width: 60rem;
+   margin: 0 auto;
+   position: relative;
+}
+
+.search-form form .box {
+   background: var(--white);
+   border: none;
+   box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+   padding: 1.5rem 2rem;
+   font-size: 1.6rem;
+}
+
+.search-form form .btn {
+   background: var(--black);
+   border: none;
+   padding: 1.5rem 3rem;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+   .hero-buttons {
+      flex-direction: column;
+      align-items: center;
+   }
+   
+   .features .box-container {
+      grid-template-columns: 1fr;
+   }
+   
+   .quick-actions {
+      bottom: 1rem;
+      right: 1rem;
+   }
+   
+   .quick-actions .action-btn {
+      width: 5rem;
+      height: 5rem;
+      line-height: 5rem;
+      font-size: 1.8rem;
+   }
+}
+
+/* Loading Animation */
+.loading {
+   display: inline-block;
+   width: 2rem;
+   height: 2rem;
+   border: 3px solid rgba(255,255,255,.3);
+   border-radius: 50%;
+   border-top-color: var(--white);
+   animation: spin 1s ease-in-out infinite;
+}
+
+@keyframes spin {
+   to { transform: rotate(360deg); }
+}
+
+/* Notification Styles */
+.notification {
+   position: fixed;
+   top: 2rem;
+   right: 2rem;
+   background: var(--green);
+   color: var(--white);
+   padding: 1rem 2rem;
+   border-radius: 0.5rem;
+   box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+   z-index: 1001;
+   animation: slideIn 0.3s ease;
+}
+
+@keyframes slideIn {
+   from { transform: translateX(100%); }
+   to { transform: translateX(0); }
+}
+
+/* Price Badge */
+.price-badge {
+   background: linear-gradient(45deg, var(--red), #ff4757);
+   color: var(--white);
+   padding: 0.5rem 1rem;
+   border-radius: 2rem;
+   font-weight: bold;
+   font-size: 1.4rem;
+}
+
+/* Category Grid Enhancement */
+.home-category .box-container {
+   grid-template-columns: repeat(auto-fit, minmax(30rem, 1fr));
+   gap: 2rem;
+}
+
+.home-category .box {
+   height: auto;
+   min-height: 35rem;
+}

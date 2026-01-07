@@ -1,0 +1,8 @@
+# Ignore database config
+php/db.php
+
+# Ignore database exports
+*.sql
+
+# Ignore XAMPP logs
+*.log

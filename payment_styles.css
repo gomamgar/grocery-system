@@ -1,0 +1,147 @@
+/* Payment Gateway Styles */
+
+/* eSewa Styles */
+.esewa-payment {
+   min-height: 80vh;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+}
+
+.esewa-btn {
+   background: linear-gradient(135deg, #60bb46 0%, #4a9c35 100%);
+   color: white;
+   padding: 15px 30px;
+   border: none;
+   border-radius: 8px;
+   font-size: 16px;
+   font-weight: bold;
+   cursor: pointer;
+   width: 100%;
+   margin-top: 20px;
+   transition: all 0.3s ease;
+}
+
+.esewa-btn:hover {
+   background: linear-gradient(135deg, #4a9c35 0%, #3d8029 100%);
+   transform: translateY(-2px);
+   box-shadow: 0 5px 15px rgba(96, 187, 70, 0.4);
+}
+
+/* Khalti Styles */
+.khalti-payment {
+   min-height: 80vh;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+}
+
+.khalti-btn {
+   background: linear-gradient(135deg, #5C2D91 0%, #8E44AD 100%);
+   color: white;
+   padding: 15px 30px;
+   border: none;
+   border-radius: 8px;
+   font-size: 16px;
+   font-weight: bold;
+   cursor: pointer;
+   width: 100%;
+   margin-top: 20px;
+   transition: all 0.3s ease;
+}
+
+.khalti-btn:hover {
+   background: linear-gradient(135deg, #4A1F7A 0%, #6A2C91 100%);
+   transform: translateY(-2px);
+   box-shadow: 0 5px 15px rgba(92, 45, 145, 0.4);
+}
+
+/* Credit Card Styles */
+.creditcard-payment {
+   min-height: 80vh;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+}
+
+.creditcard-btn {
+   background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+   color: white;
+   padding: 15px 30px;
+   border: none;
+   border-radius: 8px;
+   font-size: 16px;
+   font-weight: bold;
+   cursor: pointer;
+   width: 100%;
+   margin-top: 20px;
+   transition: all 0.3s ease;
+}
+
+.creditcard-btn:hover {
+   background: linear-gradient(135deg, #162d5a 0%, #1f3f7a 100%);
+   transform: translateY(-2px);
+   box-shadow: 0 5px 15px rgba(30, 60, 114, 0.4);
+}
+
+/* Common Payment Styles */
+.payment-container {
+   background: white;
+   padding: 2rem;
+   border-radius: 15px;
+   box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+   text-align: center;
+   max-width: 450px;
+   width: 90%;
+}
+
+.payment-details {
+   margin: 20px 0;
+   padding: 20px;
+   background: #f8f9fa;
+   border-radius: 10px;
+   border-left: 4px solid #007bff;
+}
+
+.payment-details p {
+   margin: 10px 0;
+   font-size: 16px;
+}
+
+.payment-result {
+   min-height: 70vh;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+}
+
+.payment-result .container {
+   background: white;
+   padding: 2rem;
+   border-radius: 15px;
+   box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+   text-align: center;
+   max-width: 500px;
+   width: 90%;
+}
+
+.message.error {
+   background: #f8d7da;
+   color: #721c24;
+   border: 1px solid #f5c6cb;
+}
+
+.actions {
+   margin-top: 30px;
+   display: flex;
+   gap: 15px;
+   justify-content: center;
+   flex-wrap: wrap;
+}
+
+.actions .btn, .actions .option-btn {
+   min-width: 150px;
+}
